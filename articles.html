@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Articles - Ezinne Foundation</title>
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo-section">
+                <div class="logo">
+                    <img src="/logo.png" alt="Ezinne Margaret Enendu Memorial Foundation Logo" class="logo-image">
+                </div>
+                <div class="logo-text">
+                    <h1>Ezinne Margaret Enendu</h1>
+                    <h2>Memorial Foundation RTMC</h2>
+                    <p class="tagline">Where Healing and Compassion Come Together</p>
+                </div>
+            </div>
+            <nav class="navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#about">About</a></li>
+                    <li><a href="index.html#founders">Founders</a></li>
+                    <li><a href="index.html#impact">Our Impact</a></li>
+                    <li><a href="index.html#projects">Projects</a></li>
+                    <li><a href="index.html#programs">Programs</a></li>
+                    <li><a href="index.html#activities">Activities</a></li>
+                    <li><a href="index.html#donate">Donate</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Articles Page Section -->
+    <section class="articles-page">
+        <div class="container">
+            <div class="section-header">
+                <h2>All Articles</h2>
+                <div class="divider"></div>
+                <p class="section-subtitle">Stories, insights, and updates from our community</p>
+            </div>
+
+            <!-- Category Filter -->
+            <div class="category-filter">
+                <button class="filter-btn active" data-category="all">All Articles</button>
+                <button class="filter-btn" data-category="healthcare">Healthcare</button>
+                <button class="filter-btn" data-category="education">Education</button>
+                <button class="filter-btn" data-category="community">Community</button>
+                <button class="filter-btn" data-category="personal">Personal Stories</button>
+            </div>
+
+            <!-- Articles List (Scrollable) -->
+            <div class="articles-scrollable-list" id="articlesPageList">
+                <!-- Articles will be loaded here dynamically -->
+            </div>
+
+            <!-- Empty State -->
+            <div class="empty-state" id="articlesEmptyState" style="display: none;">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                    <polyline points="14,2 14,8 20,8"/>
+                    <line x1="16" y1="13" x2="8" y2="13"/>
+                    <line x1="16" y1="17" x2="8" y2="17"/>
+                    <polyline points="10,9 9,9 8,9"/>
+                </svg>
+                <p>No articles found in this category</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Article Detail Modal -->
+    <div class="modal" id="articleDetailModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="detailModalTitle">Article Title</h3>
+                <button class="modal-close" id="detailModalClose">&times;</button>
+            </div>
+            <div class="modal-body" id="detailModalBody">
+                <!-- Article content will be loaded here -->
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-secondary" id="detailModalCloseBtn">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Ezinne Margaret Enendu Memorial Foundation</h3>
+                    <p>Where Healing and Compassion Come Together</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="index.html#about">About</a></li>
+                        <li><a href="index.html#programs">Programs</a></li>
+                        <li><a href="index.html#donate">Donate</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect With Us</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Facebook</a>
+                        <a href="#" class="social-link">Twitter</a>
+                        <a href="#" class="social-link">Instagram</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Ezinne Margaret Enendu Memorial Foundation. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script type="module" src="./articles.js"></script>
+</body>
+</html>

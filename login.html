@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login - Ezinne Foundation</title>
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo-section">
+                <div class="logo">
+                    <img src="/logo.png" alt="Ezinne Margaret Enendu Memorial Foundation Logo" class="logo-image">
+                </div>
+                <div class="logo-text">
+                    <h1>Ezinne Margaret Enendu</h1>
+                    <h2>Memorial Foundation RTMC</h2>
+                    <p class="tagline">Admin Portal</p>
+                </div>
+            </div>
+            <nav class="navigation">
+                <ul>
+                    <li><a href="index.html">Back to Website</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Login Section -->
+    <section class="login-section">
+        <div class="container">
+            <div class="login-container">
+                <div class="section-header">
+                    <h2>Admin Login</h2>
+                    <div class="divider"></div>
+                    <p class="section-subtitle">Enter your credentials to access the admin panel</p>
+                </div>
+
+                <form id="loginForm" class="login-form">
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="admin@ezinnefoundation.org" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" name="password" placeholder="Enter your password" required>
+                    </div>
+                    <div id="loginMessage" class="submission-message"></div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Login</button>
+                </form>
+
+                <div class="login-help">
+                    <p>Default credentials:</p>
+                    <p><strong>Email:</strong> admin@ezinnefoundation.org</p>
+                    <p><strong>Password:</strong> admin123</p>
+                    <p class="warning">⚠️ Please change these credentials in production!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script type="module" src="./login.js"></script>
+</body>
+</html>
