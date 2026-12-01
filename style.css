@@ -1576,6 +1576,12 @@ section {
     font-size: 1.1rem;
 }
 
+.under_final_part {
+    color: var(--text-dark);
+    margin-bottom: 30px;
+    font-size: 1.1rem;
+}
+
 .donation-impact {
     display: flex;
     flex-direction: column;
@@ -1616,6 +1622,19 @@ section {
     margin-bottom: 30px;
 }
 
+.account-info a,
+.account-number a,
+.value a {
+    color: inherit;
+    text-decoration: none;
+    pointer-events: none;
+}
+
+.account-number {
+    -webkit-text-decoration: none;
+    text-decoration: none;
+}
+
 .account-info h4,
 .contact-info h4 {
     color: var(--primary-blue);
@@ -1636,6 +1655,94 @@ section {
 .account-item:last-child,
 .contact-item:last-child {
     border-bottom: none;
+}
+
+.account-row {
+    display: grid;
+    grid-template-columns: 1fr 1.4fr;
+    gap: 40px;
+    align-items: start;
+}
+
+.account-group {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 6px 10px;
+    min-width: 0;
+}
+
+.account-group .label {
+    flex: none;
+    margin-right: 0;
+}
+
+.account-group .value {
+    flex: 1 1 auto;
+    text-align: left;
+    min-width: 0;
+    word-break: break-word;
+}
+
+/* Pushes the account name column to the right side */
+.account-group-right {
+    justify-content: flex-end;
+    text-align: right;
+}
+
+.account-group-right .value {
+    flex: 0 1 auto;
+    text-align: right;
+}
+
+.account-row {
+    gap: 0;
+}
+
+.account-group {
+    padding-right: 30px;
+}
+
+.account-group-right {
+    padding-right: 0;
+    padding-left: 30px;
+    border-left: 1px solid #e0e0e0;
+}
+
+/* On tablets and phones the columns stack, so use a horizontal line instead */
+@media (max-width: 768px) {
+    .account-row {
+        gap: 20px;
+    }
+
+    .account-group {
+        padding-right: 0;
+    }
+
+    .account-group-right {
+        padding-left: 0;
+        border-left: none;
+        border-top: 1px solid #e0e0e0;
+        padding-top: 20px;
+    }
+}
+
+/* Stack the two columns on tablets and phones */
+@media (max-width: 768px) {
+    .account-row {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .account-group-right {
+        justify-content: flex-start;
+        text-align: left;
+    }
+
+    .account-group-right .value {
+        text-align: left;
+    }
 }
 
 .label {
@@ -1980,5 +2087,51 @@ section {
     .feature-tag {
         font-size: 0.75rem;
         padding: 6px 12px;
+    }
+}
+
+/* Same vertical spacing for every row */
+.account-item,
+.contact-item {
+    padding: 18px 0;
+    margin: 0;
+}
+
+.account-row {
+    display: grid;
+    grid-template-columns: 1fr 1.4fr;
+    gap: 0;
+    align-items: center;
+    padding: 18px 0;
+}
+
+.account-group {
+    padding-top: 0;
+    padding-bottom: 0;
+    margin: 0;
+}
+
+.account-group-right {
+    padding-top: 0;
+    padding-bottom: 0;
+}
+
+/* Keep the h4 spacing consistent with the rows below it */
+.account-info h4 {
+    margin-bottom: 0;
+    padding-bottom: 18px;
+}
+
+/* Mobile: same spacing when the columns stack */
+@media (max-width: 768px) {
+    .account-row {
+        grid-template-columns: 1fr;
+        gap: 18px;
+        align-items: start;
+    }
+
+    .account-group-right {
+        padding-top: 18px;
+        border-top: 1px solid #e0e0e0;
     }
 }
